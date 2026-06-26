@@ -1,0 +1,8 @@
+{
+  "buildCommand": "vite build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/api/parse-food", "destination": "/api/parse-food" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
