@@ -1,0 +1,6 @@
+{
+  "name": "Nutria Voice Calorie Tracker",
+  "description": "A modern offline-first calorie and nutrition tracker that takes food intake with voice-over / voice recording using Gemini AI parsing.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
